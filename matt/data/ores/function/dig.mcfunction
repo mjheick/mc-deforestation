@@ -1,0 +1,21 @@
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:grass_block
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:dirt
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:coarse_dirt
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:podzol
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:stone
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:gravel
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:granite
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:andesite
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:diorite
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:clay
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:sand
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:sandstone
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:water
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:lava
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:moss_block
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:deepslate
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:tuff
+
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:netherrack
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:blackstone
+fill ~-14 ~-14 ~-14 ~14 ~14 ~14 air replace minecraft:soul_sand
